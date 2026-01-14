@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Feud Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FAMILY FEUD</h1>
+            <div class="scoreboard">
+                <div class="team team1">
+                    <h2 id="team1-name">Family 1</h2>
+                    <div class="score" id="team1-score">0</div>
+                </div>
+                <div class="vs">VS</div>
+                <div class="team team2">
+                    <h2 id="team2-name">Family 2</h2>
+                    <div class="score" id="team2-score">0</div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-area">
+                <div class="question-section">
+                    <h2 id="question-text">Question will appear here</h2>
+                </div>
+
+                <div class="answers-section">
+                    <div class="answer-row" id="answer-row-1">
+                        <div class="answer-number">1</div>
+                        <div class="answer-text" id="answer-1">Answer 1</div>
+                        <div class="answer-points" id="points-1">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-2">
+                        <div class="answer-number">2</div>
+                        <div class="answer-text" id="answer-2">Answer 2</div>
+                        <div class="answer-points" id="points-2">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-3">
+                        <div class="answer-number">3</div>
+                        <div class="answer-text" id="answer-3">Answer 3</div>
+                        <div class="answer-points" id="points-3">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-4">
+                        <div class="answer-number">4</div>
+                        <div class="answer-text" id="answer-4">Answer 4</div>
+                        <div class="answer-points" id="points-4">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-5">
+                        <div class="answer-number">5</div>
+                        <div class="answer-text" id="answer-5">Answer 5</div>
+                        <div class="answer-points" id="points-5">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-6">
+                        <div class="answer-number">6</div>
+                        <div class="answer-text" id="answer-6">Answer 6</div>
+                        <div class="answer-points" id="points-6">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-7">
+                        <div class="answer-number">7</div>
+                        <div class="answer-text" id="answer-7">Answer 7</div>
+                        <div class="answer-points" id="points-7">0</div>
+                    </div>
+                    <div class="answer-row" id="answer-row-8">
+                        <div class="answer-number">8</div>
+                        <div class="answer-text" id="answer-8">Answer 8</div>
+                        <div class="answer-points" id="points-8">0</div>
+                    </div>
+                </div>
+
+                <div class="strikes-section">
+                    <h3>Strikes</h3>
+                    <div class="strikes">
+                        <div class="strike" id="strike-1">✗</div>
+                        <div class="strike" id="strike-2">✗</div>
+                        <div class="strike" id="strike-3">✗</div>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <input type="text" id="answer-input" placeholder="Type your answer..." autocomplete="off">
+                    <button id="submit-answer">Submit Answer</button>
+                    <button id="reveal-answer">Reveal Answer</button>
+                    <button id="switch-team">Zmień Drużynę</button>
+                    <button id="next-question">Next Question</button>
+                    <button id="new-game">New Game</button>
+                </div>
+
+                <div class="current-team">
+                    <p>Current Team: <span id="current-team-display">Family 1</span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
